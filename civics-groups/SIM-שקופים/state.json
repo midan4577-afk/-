@@ -7,6 +7,9 @@
   ],
   "active_document": "work.docx",
   "note_relaxations": "המורה הורה להתעלם מהקלות הקיץ; עובדים לפי הנוסח המלא",
-  "stages": {},
-  "notes": "קובץ מצב קבוצה. אין לשמור כאן מספרי זהות או פרטי קשר."
+  "stages": {
+    "intro": "completed-simulation (אקטואליות להשלמה)"
+  },
+  "notes": "קובץ מצב קבוצה. אין לשמור כאן מספרי זהות או פרטי קשר.",
+  "simulation": true
 }
